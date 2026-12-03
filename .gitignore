@@ -1,0 +1,8 @@
+# old v1 site (384 MB) and local working files
+_v1/
+.taste-skill/
+shots/
+.claude/settings.local.json
+.vercel/
+Thumbs.db
+desktop.ini

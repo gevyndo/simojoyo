@@ -1,0 +1,7 @@
+# Only the live site goes to Vercel: index.html, css/, js/, img/
+_v1/
+google-sheet/
+.claude/
+.taste-skill/
+shots/
+*.md
