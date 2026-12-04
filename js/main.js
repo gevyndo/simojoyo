@@ -90,7 +90,7 @@
           '<h3>' + c.name + '</h3>' +
           '<p>' + c.desc + '</p>' +
           '<ul class="chips">' + c.items.map(function (t) { return '<li>' + t + '</li>'; }).join('') + '</ul>' +
-          '<div class="cat__cta"><a class="btn btn--dark" target="_blank" rel="noopener" href="' +
+          '<div class="cat__cta"><a class="btn btn--navy" target="_blank" rel="noopener" href="' +
             waLink('Halo Simojoyo, saya ingin menanyakan unit ' + c.name + '.') + '">' +
             '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>Tanya unit ' + c.name.toLowerCase() + '</a></div>' +
         '</div>' +
