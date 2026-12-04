@@ -204,7 +204,6 @@ address { font-style: normal; }
 .cert { background: #fff; padding: 14px; border-radius: 6px; box-shadow: 0 30px 60px -30px rgba(0, 0, 0, .35); transform: rotate(-2deg); max-width: 460px; justify-self: center; transition: transform .4s var(--ease); }
 .cert:hover { transform: rotate(0) scale(1.02); }
 .cert__no { color: var(--muted); margin-top: 16px; }
-.cert__no + .cert__no { margin-top: 6px; color: var(--ink); }
 .scope { margin: 28px 0 20px; padding: 20px 22px; background: #fff; border-left: 4px solid var(--orange); }
 .scope .mono { color: var(--orange); margin-bottom: 6px; }
 .scope p:last-child { font-size: 19px; font-weight: 600; line-height: 1.35; }
